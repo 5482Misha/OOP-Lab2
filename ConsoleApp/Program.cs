@@ -34,7 +34,7 @@ namespace ConsoleApp
                 }
                 else
                 {
-                    Console.WriteLine($"\nРезультат обчислення: s = {s:F4}");
+                    Console.WriteLine($"\nРезультат обчислення: s = {s:F3}");
                 }
             }
 
